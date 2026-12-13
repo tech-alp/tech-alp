@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="188" viewBox="0 0 300 188" role="img" aria-labelledby="title desc">
+<title id="title">runmark</title>
+<desc id="desc">Plans, Git &amp; agent context. Local-first. Open the repository on GitHub.</desc>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">
+<rect x="1" y="1" width="298" height="186" rx="14" fill="#101820" stroke="#314250" stroke-width="2"/>
+<path d="M22 52H278" stroke="#314250"/>
+<path d="M260 24h14v14 M274 24l-16 16" fill="none" stroke="#7de8bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="22" y="34" font-size="13" fill="#ffcb85" font-weight="600" >03</text><text x="53" y="34" font-size="10" fill="#a9bac8" font-weight="500" letter-spacing=".5">DEVELOPER TOOLS</text><text x="22" y="91" font-size="26" fill="#edf4f7" font-weight="600" >runmark</text><text x="22" y="128" font-size="14" fill="#a9bac8" font-weight="400" >Plans, Git &amp; agent</text><text x="22" y="150" font-size="14" fill="#a9bac8" font-weight="400" >context. Local-first.</text><rect x="22" y="169" width="26" height="3" rx="1.5" fill="#7de8bc"/>
+</g>
+</svg>
